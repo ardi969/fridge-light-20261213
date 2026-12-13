@@ -59,6 +59,10 @@ const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), line + "\n", "utf8");
 console.log(line);
+// Report the headroom as well as the counts: the line was
+// kept a few characters under the gate on purpose, and a
+// future edit that quietly eats that margin should be visible
+// in the run output rather than failing at the scorer.
 console.log(
   `${chars} characters, ${Buffer.byteLength(line, "utf8")} bytes, ` +
     `${160 - chars} under the gate`,
