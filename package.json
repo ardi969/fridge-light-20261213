@@ -1,0 +1,8 @@
+{
+  "name": "fridge-light-20261213",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One line from the fridge light at 3 a.m., entered in make.fun's bounty."
+}
